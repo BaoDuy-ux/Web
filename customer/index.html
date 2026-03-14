@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Áo Quần - Mua Sắm Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="brand">
+                <i class="fas fa-tshirt"></i>
+                <span>Shop Áo Quần</span>
+            </a>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input id="searchInput" type="text" placeholder="Tìm sản phẩm áo quần...">
+            </div>
+            <div class="header-actions">
+                <button id="cartToggle" class="icon-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount" class="badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub nav (categories) -->
+    <nav class="subnav">
+        <div class="container subnav-content">
+            <button class="chip active" data-category="">Tất cả</button>
+            <button class="chip" data-category="ao">Áo</button>
+            <button class="chip" data-category="quan">Quần</button>
+            <button class="chip" data-category="vay">Váy</button>
+            <button class="chip" data-category="ao-khoac">Áo khoác</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Bộ sưu tập áo quần mới</h1>
+                <p>Phong cách hiện đại, phù hợp mọi dịp. Quản lý dễ dàng ở hệ thống QLBH, mua sắm nhanh ở đây.</p>
+                <button class="btn btn-primary" id="heroShopBtn">
+                    <i class="fas fa-shopping-bag"></i> Mua ngay
+                </button>
+            </div>
+            <div class="hero-card">
+                <div class="hero-stats">
+                    <div>
+                        <h3>+120</h3>
+                        <p>Mẫu áo</p>
+                    </div>
+                    <div>
+                        <h3>+80</h3>
+                        <p>Mẫu quần</p>
+                    </div>
+                    <div>
+                        <h3>+60</h3>
+                        <p>Mẫu váy</p>
+                    </div>
+                </div>
+                <p class="hero-note">Tất cả dữ liệu sản phẩm / đơn hàng có thể đồng bộ với web quản lý bán hàng (admin).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product list -->
+    <main class="container main">
+        <header class="main-header">
+            <div>
+                <h2>Sản phẩm nổi bật</h2>
+                <p class="muted">Áo quần được ưa chuộng, dễ kết nối với hệ thống quản lý kho.</p>
+            </div>
+            <div class="sort-box">
+                <select id="sortSelect">
+                    <option value="default">Sắp xếp: Mặc định</option>
+                    <option value="price-asc">Giá tăng dần</option>
+                    <option value="price-desc">Giá giảm dần</option>
+                    <option value="name-asc">Tên A-Z</option>
+                </select>
+            </div>
+        </header>
+
+        <section id="productGrid" class="product-grid">
+            <!-- JS render sản phẩm -->
+        </section>
+    </main>
+
+    <!-- Cart drawer -->
+    <div id="cartOverlay" class="cart-overlay"></div>
+    <aside id="cartDrawer" class="cart-drawer">
+        <header class="cart-header">
+            <h3>Giỏ hàng</h3>
+            <button id="cartClose" class="icon-btn">
+                <i class="fas fa-times"></i>
+            </button>
+        </header>
+        <section id="cartItems" class="cart-items">
+            <!-- JS render item -->
+        </section>
+        <footer class="cart-footer">
+            <div class="cart-row">
+                <span>Tạm tính</span>
+                <span id="cartSubtotal">0 đ</span>
+            </div>
+            <div class="cart-row">
+                <span>Phí ship (ước tính)</span>
+                <span>30.000 đ</span>
+            </div>
+            <div class="cart-row total">
+                <span>Tổng cộng</span>
+                <span id="cartTotal">0 đ</span>
+            </div>
+            <button id="checkoutBtn" class="btn btn-primary btn-block">
+                <i class="fas fa-credit-card"></i> Đặt hàng
+            </button>
+        </footer>
+    </aside>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
